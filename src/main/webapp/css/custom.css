@@ -1,0 +1,44 @@
+body {
+    font-family: 'Lora', serif;
+    background-color: #f4f1e9;
+    color: #4a4a4a;
+}
+
+.navbar {
+    background-color: #4a6c3a !important;
+}
+
+.navbar-brand, .nav-link {
+    color: #fff !important;
+}
+
+.btn-primary {
+    background-color: #6a8b5e;
+    border-color: #6a8b5e;
+}
+
+.btn-primary:hover {
+    background-color: #5a7b4e;
+    border-color: #5a7b4e;
+}
+
+.card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.container {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.tab-pane .list-group-item a {
+    color: #4a6c3a;
+    text-decoration: none;
+}
+
+.tab-pane .list-group-item a:hover {
+    text-decoration: underline;
+}
